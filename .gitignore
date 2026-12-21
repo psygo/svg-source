@@ -18,7 +18,6 @@
 !LICENSE
 !README.md
 !CLAUDE.md
-!manifest.json
 
 # Exclude lock files
 *.lock.json
