@@ -24,6 +24,9 @@
 > **Note**
 > While we only release new versions of SVG Source after testing it on local hardware, there are bugs and issues that will slip through. If you happen to run into any issues, please [open an issue](https://github.com/finitesingularity/svg-source/issues) and we will work to resolve it.
 
+## About this fork
+This is a fork with a few extra features (independent width and height, `Both` as the default scaling mode, and sharper rendering when a source is scaled in the preview), proposed upstream as separate pull requests. Installers for Windows (`.msi`), macOS (`.pkg`) and Linux (`.deb`) are on the [releases page](https://github.com/psygo/svg-source/releases). They install the same `svg-source` plugin as the original, so install one or the other, not both.
+
 ## Introduction
 An SVG (Scalable Vector Graphics) file is an XML-based image format that uses vector data to display crisp, resolution-independent graphics at any size. The SVG Source plugin adds native support for SVG files and text in OBS, letting you easily integrate scalable, dynamic graphics into your scenes.
 
